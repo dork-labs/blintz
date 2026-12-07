@@ -82,7 +82,7 @@
     "@prosemirror-adapter/react": "0.5.5",
     "@types/mdast": "^4.0.4",
     "codemirror": "^6.0.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "katex": "^0.18.10",
     "lucide-static": "^1.21.0",
     "mdast-util-directive": "^3.1.1",
